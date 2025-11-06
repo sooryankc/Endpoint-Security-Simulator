@@ -1,0 +1,6 @@
+{
+    "host": "localhost",
+    "user": "security_user",
+    "password": "SecurePass123",
+    "database": "endpoint_security"
+}
